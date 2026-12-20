@@ -1,13 +1,14 @@
-const CACHE_NAME = 'rallyman-dirt-v1';
+const CACHE_NAME = 'rallyman-dirt-v2';
+const BASE_URL = self.registration.scope;
 const STATIC_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.webmanifest',
-  '/assets/cover-bg.jpg',
-  '/assets/favicon.png',
-  '/assets/icon-192.png',
-  '/assets/icon-512.png',
-  '/assets/apple-touch-icon.png',
+  BASE_URL,
+  new URL('index.html', BASE_URL).href,
+  new URL('manifest.webmanifest', BASE_URL).href,
+  new URL('assets/cover-bg.jpg', BASE_URL).href,
+  new URL('assets/favicon.png', BASE_URL).href,
+  new URL('assets/icon-192.png', BASE_URL).href,
+  new URL('assets/icon-512.png', BASE_URL).href,
+  new URL('assets/apple-touch-icon.png', BASE_URL).href,
 ];
 
 self.addEventListener('install', (event) => {
@@ -42,7 +43,7 @@ self.addEventListener('fetch', (event) => {
           }
           return response;
         })
-        .catch(() => caches.match('/index.html'));
+          .catch(() => caches.match(new URL('index.html', BASE_URL).href));
     })
   );
 });

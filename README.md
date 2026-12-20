@@ -41,9 +41,16 @@ npm run preview
 
 > En PowerShell, si la ejecución de scripts `.ps1` está restringida, utiliza `npm.cmd` en lugar de `npm`.
 
+## Desplegar en GitHub Pages
+
+El workflow de GitHub Actions compila y publica la aplicación automáticamente al hacer push a `main` o al iniciarlo manualmente desde la pestaña **Actions**.
+
+1. En el repositorio, abre **Settings → Pages** y selecciona **GitHub Actions** como origen del despliegue.
+2. Haz push a `main`; al finalizar el workflow, la aplicación estará disponible en `https://iserrano75.github.io/rallyman-dirt-companion/`.
+
 ## Instalar en iOS y Android
 
-1. Despliega la carpeta `dist/` en cualquier hosting HTTPS (por ejemplo Vercel, Netlify o Cloudflare Pages) o accede por red local.
+1. Despliega la carpeta `dist/` en cualquier hosting HTTPS (por ejemplo GitHub Pages, Vercel, Netlify o Cloudflare Pages) o accede por red local.
 2. **iOS (Safari)**: pulsa *Compartir* → *Añadir a pantalla de inicio*.
 3. **Android (Chrome)**: pulsa el menú → *Instalar aplicación* o *Añadir a pantalla de inicio*.
 

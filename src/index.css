@@ -73,7 +73,7 @@ body {
   z-index: 0;
   pointer-events: none;
   background-color: var(--paper-bg);
-  background-image: url('/assets/cover-bg.jpg');
+  background-image: var(--cover-bg-image);
   background-size: cover;
   background-position: center 22%;
   background-repeat: no-repeat;
