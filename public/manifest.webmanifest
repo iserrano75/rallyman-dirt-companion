@@ -1,0 +1,24 @@
+{
+  "name": "Rallyman: DIRT Companion",
+  "short_name": "Rallyman DIRT",
+  "description": "Stage timer, turn logger, and Rally Sheet companion for Rallyman: DIRT",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f0ed",
+  "theme_color": "#c8471f",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
